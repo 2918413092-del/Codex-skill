@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材参考答案构建器"
+  short_description: "从教材 PDF 生成并验收学术化 LaTeX 参考答案"
+  default_prompt: "使用 $build-textbook-solutions 将这份教材 PDF 制作为逐题审查的 LaTeX 参考答案与发布 PDF."
