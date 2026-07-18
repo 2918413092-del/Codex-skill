@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材答案册一键构建器"
+  short_description: "一次调用持续完成整本答案册、双轮审校、PDF 与源码包"
+  default_prompt: "使用 $build-textbook-solutions 在一次连续运行中把这份教材 PDF 制作为完整、逐题审校的 LaTeX 答案册、最终 PDF 与可编译源码包."
